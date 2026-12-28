@@ -3,7 +3,7 @@
   <h1>PromptIn — Landing Page</h1>
   <p><b>The marketing site for PromptIn, an AI prompt manager browser extension.</b><br/>A Next.js landing page for the extension that organizes prompts across ChatGPT, Claude, Gemini and other AI tools.</p>
   <p>
-    <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-blue.svg"></a>
+    <a href="LICENSE"><img alt="License: GPL v3" src="https://img.shields.io/badge/License-GPLv3-blue.svg"></a>
     <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white">
     <img alt="React" src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB">
     <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white">
@@ -58,8 +58,8 @@ npm run start
 
 ## License
 
-Released under the [MIT License](LICENSE) © 2026 Olivier Lüthy. You're free to use, modify and distribute this
-software, including commercially, as long as the copyright notice and license are included.
+Released under the [GNU General Public License v3.0](LICENSE) © 2026 Olivier Lüthy. You're free to use, modify and distribute this
+software, including commercially, as long as any version you distribute is also licensed under the GPLv3 and comes with its source code.
 
 ## Author
 
